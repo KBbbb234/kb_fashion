@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact — Jaison Clothes</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header"><div class="container"><h1 class="logo">Jaison Clothes</h1>
+    <nav><a href="index.html">Home</a> <a href="about.html">About</a> <a href="contact.html">Contact</a></nav></div></header>
+  <main class="container">
+    <h2>Contact Jaison</h2>
+    <p>Phone: +263 780673359 </p>
+    <p>Email: maisirjaison@gmail.com </p>
+    <h3>Send a message</h3>
+    <form id="contact-form">
+      <label>Name<br><input name="name" required></label><br><br>
+      <label>Message<br><textarea name="message" rows="6" required></textarea></label><br><br>
+      <button type="submit" class="btn">Send</button>
+    </form>
+  </main>
+  <footer class="site-footer"><div class="container"><p>© <span id="year"></span> Jaison Junior Maisiri</p></div></footer>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    document.getElementById('contact-form').addEventListener('submit', function(e){
+      e.preventDefault();
+      alert('Thanks! This demo form does not send messages. Replace with a real form handler or email link.');
+    });
+  </script>
+</body>
+</html>

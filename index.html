@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Jaison Junior Maisiri - Jaison Clothes</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="logo">Jaison Maisiri's Closet</h1>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <button id="cartBtn" class="cart-btn">Cart (<span id="cart-count">0</span>)</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h2>Quality clothing for every day</h2>
+      <p>Hand-picked styles. Local delivery available.</p>
+      <a href="#products" class="btn">Shop Now</a>
+    </section>
+
+    <section id="products" class="products">
+      <h3>Featured Products</h3>
+      <div class="product-grid" id="product-grid">
+        <!-- Products injected by JavaScript -->
+      </div>
+    </section>
+
+    <section class="how" aria-labelledby="how-heading">
+      <h3 id="how-heading">How it works</h3>
+      <ol>
+        <li>Browse the collection</li>
+        <li>Add items to cart</li>
+        <li>Contact Jaison to complete payment & delivery</li>
+      </ol>
+    </section>
+  </main>
+
+  <div id="cart-modal" class="cart-modal hidden" role="dialog" aria-modal="true" aria-label="Shopping cart">
+    <div class="cart-content">
+      <button id="close-cart" class="close-cart">&times;</button>
+      <h3>Your Cart</h3>
+      <div id="cart-items"></div>
+      <div class="cart-footer">
+        <strong>Total: </strong><span id="cart-total">0.00</span> USD
+        <button id="checkout" class="btn">Checkout / Contact Seller</button>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Jaison Junior Maisiri — All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
